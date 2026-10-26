@@ -1,0 +1,83 @@
+<!ELEMENT etapa (nombre, numero, longitud_etapa, fecha, mejor_tiempo, velocidad_media, desnivel, ciudad_comienzo, ciudad_fin, tipo_etapa, galerias, lugar_salida, lugar_meta, hitos, puntos_anonimos, clasificacion)>
+
+<!ELEMENT nombre (#PCDATA)>
+<!ELEMENT numero (#PCDATA)>
+<!ELEMENT longitud_etapa (#PCDATA)>
+<!ATTLIST longitud_etapa tipo_unidad CDATA #REQUIRED>
+<!ELEMENT fecha (#PCDATA)>
+
+<!ELEMENT mejor_tiempo (#PCDATA)>
+<!ELEMENT velocidad_media (#PCDATA)>
+<!ATTLIST velocidad_media tipo_unidad CDATA #REQUIRED>
+
+<!ELEMENT desnivel (#PCDATA)>
+<!ATTLIST desnivel tipo_unidad CDATA #REQUIRED>
+
+<!ELEMENT ciudad_comienzo (#PCDATA)>
+<!ELEMENT ciudad_fin (#PCDATA)>
+
+<!ELEMENT tipo_etapa (#PCDATA)>
+
+<!ELEMENT galerias (referencias,galeria_fotografias,galeria_videos,galeria_sonidos)>
+
+<!ELEMENT referencias (referencia+)>
+<!ELEMENT referencia (#PCDATA)>
+
+<!ELEMENT galeria_fotografias (fotografia+)>
+<!ELEMENT fotografia EMPTY>
+<!ATTLIST fotografia fuente ENTITY #REQUIRED>
+
+<!ENTITY salida SYSTEM "../multimedia/image/salida.jpg" NDATA jpg>
+<!ENTITY meta SYSTEM "../multimedia/image/meta.jpg" NDATA jpg>
+<!NOTATION jpg SYSTEM "image/jpg">
+
+<!ELEMENT galeria_videos (video+)>
+<!ELEMENT video EMPTY>
+<!ATTLIST video fuente ENTITY #REQUIRED>
+
+<!ENTITY salida_video SYSTEM "../multimedia/video/salida.mp4" NDATA mp4> 
+<!NOTATION mp4 SYSTEM "video/mp4">
+
+<!ELEMENT galeria_sonidos (sonido+)>
+<!ELEMENT sonido EMPTY>
+<!ATTLIST sonido fuente ENTITY #REQUIRED>
+
+<!ENTITY podcast SYSTEM "../multimedia/audio/podcast.mp3" NDATA mp3> 
+<!NOTATION mp3 SYSTEM "audio/mp3">
+
+<!ELEMENT coordenadas (longitud,latitud,altitud)>
+<!ELEMENT longitud (#PCDATA)>
+<!ATTLIST longitud unidades CDATA #REQUIRED>
+<!ELEMENT latitud (#PCDATA)>
+<!ATTLIST latitud unidades CDATA #REQUIRED>
+<!ELEMENT altitud (#PCDATA)>
+<!ATTLIST altitud unidades CDATA #REQUIRED>
+<!ELEMENT distancia (#PCDATA)>
+<!ATTLIST distancia unidades CDATA #REQUIRED>
+
+<!ELEMENT hitos (puerto_montana*, sprint*)>
+<!ELEMENT puerto_montana (nombre_hito, categoria, coordenadas, distancia)>
+<!ELEMENT sprint (nombre_hito, tipo_sprint, coordenadas, distancia)>
+<!ELEMENT nombre_hito (#PCDATA)>
+<!ELEMENT categoria (#PCDATA)>
+<!ELEMENT tipo_sprint (#PCDATA)>
+
+<!ELEMENT lugar_salida (coordenadas)>
+<!ELEMENT lugar_meta (coordenadas)>
+<!ELEMENT puntos_anonimos (punto*)>
+<!ELEMENT punto (nombre?, coordenadas, distancia)>
+
+<!ELEMENT clasificacion (clasificacion_etapa,clasificacion_general,clasificacion_equipos)>
+
+<!ELEMENT clasificacion_etapa (corredor, corredor, corredor)>
+<!ELEMENT clasificacion_general (corredor, corredor, corredor)>
+<!ELEMENT clasificacion_equipos (equipo, equipo, equipo)>
+
+<!ELEMENT corredor (posicion, nombre_corredor, tiempo, diferencia?)>
+<!ELEMENT posicion (#PCDATA)>
+<!ELEMENT nombre_corredor (#PCDATA)>
+<!ELEMENT tiempo (#PCDATA)>
+<!ELEMENT diferencia (#PCDATA)>
+
+<!ELEMENT equipo (posicion, nombre_equipo, tiempo, diferencia?)>
+<!ELEMENT nombre_equipo (#PCDATA)>

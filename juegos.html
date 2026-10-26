@@ -1,0 +1,129 @@
+<!DOCTYPE HTML>
+
+<html lang="es">
+<head>
+    <!-- Datos que describen el documento -->
+    <meta charset="UTF-8" />
+    <title>LaVuelta2026: Juegos</title>
+
+    <meta name="author" content="Alejandro Rivada Rodríguez" />
+    <meta name="description" content="Documento juegos del proyecto LaVuelta2026" />
+   
+    <meta name ="viewport" content ="width=device-width, initial-scale=1.0" />
+
+    <!--Enlace a las hojas de estilo-->
+    <link rel="stylesheet" type="text/css" href="estilo/estilo.css" />
+    <link rel="stylesheet" type="text/css" href="estilo/layout.css" />
+
+    <!--Favicon del proyecto-->
+    <link rel="icon" type="image/png" href="multimedia/image/faviconV2.png" sizes="32x32" />
+</head>
+
+<body>
+   <!-- contenido de juegos.html  -->
+    <header>
+        <h1><a href="index.html" title="Página principal de La Vuelta 2026">LaVuelta2026</a></h1>
+        <nav>
+            <a href="index.html" title="Página principal de La Vuelta 2026">Inicio</a>
+            <a href="ciclista.html" title="Información del ciclista">Ciclista</a>
+            <a href="equipo.html" title="Información del equipo">Equipo</a>
+            <a href="etapa.html" title="Información de la etapa asignada">Etapa</a>
+            <a href="meteorologia.html" title="Información del tiempo para la etapa">Meteorología</a>
+            <a href="clasificaciones.html" title="Clasificaciones de la etapa y generales">Clasificaciones</a>
+            <a href="juegos.html" aria-current="page" title="Juegos interactivos de la etapa">Juegos</a>
+            <a href="ayuda.html" title="Ayuda general sobre el uso del sitio web">Ayuda</a>
+        </nav>
+    </header>
+
+    <nav aria-label="migas">
+        <ol>
+            <li><a href="index.html" title="Página principal de La Vuelta 2026">Inicio</a></li>
+            <li>&gt;&gt;</li>
+            <li>Juegos</li>
+        </ol>
+    </nav>
+
+    <main>
+        <h2>Juegos</h2>
+
+        <h3>¿Conoces la etapa?</h3>
+        <p>Este juego consiste en 10 preguntas diseñadas para poner a prueba tus conocimientos sobre la información de la etapa.</p>
+
+        <form>
+            <fieldset>
+                <legend>Dos Hermanas a Sevilla</legend>
+            
+                <label for="numero_etapa">1. Número de la etapa (1-21):</label>
+                <input type="number" id="numero_etapa" min="1" max="21" />
+
+                <label for="fecha_etapa">2. Fecha de celebración:</label>
+                <input type="date" id="fecha_etapa" />
+
+                <label for="ciudad_salida">3. Ciudad o lugar de salida:</label>
+                <select id="ciudad_salida">
+                    <option>Seleccione una opción</option>
+                    <option>Dos Hermanas</option>
+                    <option>Sevilla</option>
+                    <option>Mónaco</option>
+                    <option>Granada</option>
+                    <option>Andorra La Vella</option>
+                </select>
+
+                <label for="ciudad_meta">4. Ciudad o lugar de llegada:</label>
+                <select id="ciudad_meta">
+                    <option>Seleccione una opción</option>
+                    <option>Dos Hermanas</option>
+                    <option>Sevilla</option>
+                    <option>Mónaco</option>
+                    <option>Granada</option>
+                    <option>Andorra La Vella</option>
+                </select>
+
+                <fieldset>
+                    <legend>5. Tipo de etapa:</legend>
+                    <label for="tipo_llana"><input type="radio" id="tipo_llana" name="tipo_etapa" value="llana" /> Llana</label>
+                    <label for="tipo_media_montana"><input type="radio" id="tipo_media_montana" name="tipo_etapa" value="media_montana" /> Media montaña</label>
+                    <label for="tipo_montana"><input type="radio" id="tipo_montana" name="tipo_etapa" value="montana" /> Montaña</label>
+                    <label for="tipo_cri"><input type="radio" id="tipo_cri" name="tipo_etapa" value="cri" /> Contrarreloj individual</label>
+                    <label for="tipo_cre"><input type="radio" id="tipo_cre" name="tipo_etapa" value="cre" /> Contrarreloj por equipos</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>6. Hitos presentes en la etapa:</legend>
+                    <label for="hito_puerto"><input type="checkbox" id="hito_puerto" /> Puerto de montaña</label>
+                    <label for="hito_especial"><input type="checkbox" id="hito_especial" /> Puerto categoría especial</label>
+                    <label for="hito_sprint_int"><input type="checkbox" id="hito_sprint_int" /> Sprint intermedio</label>
+                    <label for="hito_sprint_bon"><input type="checkbox" id="hito_sprint_bon" /> Sprint bonificado</label>
+                    <label for="hito_ninguno"><input type="checkbox" id="hito_ninguno" /> Sin hitos</label>
+                </fieldset>
+
+                <label for="dureza_etapa">7. Valora la dureza de la etapa (1 a 10):</label>
+                <input type="range" id="dureza_etapa" min="1" max="10" />
+
+                <label for="longitud_etapa">8. Longitud de la etapa (km):</label>
+                <input type="number" id="longitud_etapa" step="0.1" />
+
+                <label for="desnivel_etapa">9. Desnivel acumulado (m):</label>
+                <input type="number" id="desnivel_etapa" />
+
+                <label for="descripcion_etapa">10. Breve descripción de la etapa:</label>
+                <textarea id="descripcion_etapa" rows="4" cols="50"></textarea>
+
+                <label for="nombre_usuario">Nombre del participante:</label>
+                <input type="text" id="nombre_usuario" />
+
+                <button type="submit">Enviar respuestas</button>
+
+            </fieldset>
+        </form>
+    </main>
+
+    <footer>
+        <p>Alejandro Rivada Rodríguez</p>
+        <address>
+            <a href="mailto:UO295528@uniovi.es">UO295528@uniovi.es</a>
+        </address>
+    </footer>
+
+</body>
+</html>

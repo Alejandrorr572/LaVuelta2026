@@ -1,0 +1,135 @@
+<!DOCTYPE HTML>
+<html lang="es">
+<head>
+    <!-- Datos que describen el documento -->
+    <meta charset="UTF-8"/>
+    <title>LaVuelta2026:Ciclista</title>
+
+    <meta name="author" content="Alejandro Rivada Rodríguez" />
+    <meta name="description" content="Documento ciclista del proyecto LaVuelta2026" />
+    
+    <meta name ="viewport" content ="width=device-width, initial-scale=1.0" />
+
+    <!--Enlace a las hojas de estilo-->
+    <link rel="stylesheet" type="text/css" href="estilo/estilo.css" />
+    <link rel="stylesheet" type="text/css" href="estilo/layout.css" />
+
+    <!--Favicon del proyecto-->
+    <link rel="icon" type="image/png" href="multimedia/image/faviconV2.png" sizes="32x32" />
+</head>
+
+<body>
+    <header>
+        <h1><a href="index.html" title="Página principal de La Vuelta 2026">LaVuelta2026</a></h1>
+        <nav>
+            <a href="index.html" title="Página principal de La Vuelta 2026">Inicio</a>
+            <a href="ciclista.html" aria-current="page" title="Información del ciclista">Ciclista</a>
+            <a href="equipo.html" title="Información del equipo">Equipo</a>
+            <a href="etapa.html" title="Información de la etapa asignada">Etapa</a>
+            <a href="meteorologia.html" title="Información del tiempo para la etapa">Meteorología</a>
+            <a href="clasificaciones.html" title="Clasificaciones de la etapa y generales">Clasificaciones</a>
+            <a href="juegos.html" title="Juegos interactivos de la etapa">Juegos</a>
+            <a href="ayuda.html" title="Ayuda general sobre el uso del sitio web">Ayuda</a>
+        </nav>
+    </header>
+
+    <nav aria-label="migas">
+        <ol>
+            <li><a href="index.html" title="Página principal de La Vuelta 2026">Inicio</a></li>
+            <li>&gt;&gt;</li>
+            <li>Ciclista</li>
+        </ol>
+    </nav>
+
+    <main>
+        <h2>Wout van Aert</h2>
+
+        <section>
+            <h3>Datos personales</h3>
+            <ul>
+                <li>Wout van Aert</li>
+                <li>15/09/1994</li>
+                <li>Bélgica</li>
+                <li>Team Visma | Lease a Bike</li>
+                <li>Dorsal: 31</li>
+            </ul>
+        
+            <picture>
+                <source media="(max-width: 768px)" srcset="multimedia/image/ciclista_movil.png" width="150" height="228" />
+
+                <source media="(max-width: 1024px)" srcset="multimedia/image/ciclista_tablet.png" width="225" height="341" />
+
+                <img src="multimedia/image/ciclista.png" width="300" height="455" alt="Fotografía del ciclista Wout van Aert" />
+            </picture>
+        </section>
+
+        <section>
+            <h3>Datos equipos</h3>
+            <ol>
+                <li>Team Visma | Lease a Bike (2024 - Presente)</li>
+                <li>Jumbo-Visma (2019 - 2023)</li>
+                <li>Vérandas Willems-Crelan (2017 - 2018)</li>
+                <li>Crelan-Vastgoedservice (2016)</li>
+                <li>Vastgoedservice-Golden Palace (2014 - 2015)</li>
+                <li>Young Telenet-Fidea Cycling Team (2012)</li>
+            </ol>
+        </section>
+
+        <section>
+            <h3>Palmarés</h3>
+            <table>
+                <caption>Resultados de Wout van Aert</caption>
+                <tr>
+                    <th scope="col" id="datos">Datos</th>
+                    <th scope="col" id="resultados">Resultados</th>
+                </tr>
+                <tr>
+                    <th scope="row" id="podiums">Podiums</th>
+                    <td headers="resultados podiums">140</td>
+                </tr>
+                <tr>
+                    <th scope="row" id="victorias">Victorias</th>
+                    <td headers="resultados victorias">57</td>
+                </tr>
+                <tr>
+                    <th scope="row" id="maillots">Maillots</th>
+                    <td headers="resultados maillots">7</td>
+                </tr>
+                <tr>
+                    <th scope="row" id="equipos">Equipos</th>
+                    <td headers="resultados equipos">6</td>
+                </tr>
+                <tr>
+                    <th scope="row" id="etapas">Etapas</th>
+                    <td headers="resultados etapas">2</td>
+                </tr>
+            </table>
+        </section>
+
+        <section>
+            <h3>Multimedia</h3>
+            <p><a href="https://www.lavuelta.es/es/equipo/TVL/team-visma-lease-a-bike">Team Visma | Lease a Bike</a> en la Vuelta Ciclista a España 2026.</p>
+        
+            <video controls poster="multimedia/image/poster_equipo.png" width="426" height="240">
+                <source src="multimedia/video/presentacion.webm" type="video/webm" />
+                <source src="multimedia/video/presentacion.mp4" type="video/mp4" />
+                Tu navegador no soporta la etiqueta de video.
+            </video>
+
+            <audio controls>
+                <source src="multimedia/audio/historia_equipo.wav" type="audio/wav" />
+                <source src="multimedia/audio/historia_equipo.mp3" type="audio/mpeg" />
+                Tu navegador no soporta la etiqueta de audio.
+            </audio>
+        </section>
+    </main>
+
+    <footer>
+        <p>Alejandro Rivada Rodríguez</p>
+        <address>
+            <a href="mailto:UO295528@uniovi.es">UO295528@uniovi.es</a>
+        </address>
+    </footer>
+
+</body>
+</html>

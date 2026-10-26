@@ -1,0 +1,283 @@
+<?xml version='1.0' encoding='utf-8'?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Planimetría de la Etapa</name>
+    <description>Puntos y trazado generados usando el árbol DOM de ElementTree</description>
+    <Style id="rojo">
+      <IconStyle>
+        <Icon>
+          <href>http://maps.google.com/mapfiles/ms/icons/red-dot.png</href>
+        </Icon>
+      </IconStyle>
+    </Style>
+    <Style id="verde">
+      <IconStyle>
+        <Icon>
+          <href>http://maps.google.com/mapfiles/ms/icons/green-dot.png</href>
+        </Icon>
+      </IconStyle>
+    </Style>
+    <Style id="azul">
+      <IconStyle>
+        <Icon>
+          <href>http://maps.google.com/mapfiles/ms/icons/blue-dot.png</href>
+        </Icon>
+      </IconStyle>
+    </Style>
+    <Style id="amarillo">
+      <IconStyle>
+        <Icon>
+          <href>http://maps.google.com/mapfiles/ms/icons/yellow-dot.png</href>
+        </Icon>
+      </IconStyle>
+    </Style>
+    <Style id="lineaTrazado">
+      <LineStyle>
+        <color>ff0000ff</color>
+        <width>4</width>
+      </LineStyle>
+    </Style>
+    <Placemark>
+      <name>Salida de la Etapa</name>
+      <styleUrl>#rojo</styleUrl>
+      <Point>
+        <coordinates>-5.92503,37.24186,39.0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Sprint: Sprint San José de la Rinconada</name>
+      <styleUrl>#azul</styleUrl>
+      <Point>
+        <coordinates>-5.93794,37.48049,13</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Los Palacios y Villafranca</name>
+      <styleUrl>#amarillo</styleUrl>
+      <Point>
+        <coordinates>-5.92429,37.16286,12.0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Utrera</name>
+      <styleUrl>#amarillo</styleUrl>
+      <Point>
+        <coordinates>-5.79604,37.18141,35.0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>El Coronil</name>
+      <styleUrl>#amarillo</styleUrl>
+      <Point>
+        <coordinates>-5.64388,37.08183,94.0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Caleras de la Sierra</name>
+      <styleUrl>#amarillo</styleUrl>
+      <Point>
+        <coordinates>-5.52796,37.06859,169.0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Morón de la Frontera</name>
+      <styleUrl>#amarillo</styleUrl>
+      <Point>
+        <coordinates>-5.47226,37.10576,201.0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Alcalá de Guadalaíra</name>
+      <styleUrl>#amarillo</styleUrl>
+      <Point>
+        <coordinates>-5.81313,37.32318,61.0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Mairena del Alcor</name>
+      <styleUrl>#amarillo</styleUrl>
+      <Point>
+        <coordinates>-5.78002,37.36282,132.0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>El Viso del Alcor</name>
+      <styleUrl>#amarillo</styleUrl>
+      <Point>
+        <coordinates>-5.75805,37.38765,141.0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Carmona</name>
+      <styleUrl>#amarillo</styleUrl>
+      <Point>
+        <coordinates>-5.67951,37.43608,197.0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>La Rinconada</name>
+      <styleUrl>#amarillo</styleUrl>
+      <Point>
+        <coordinates>-5.92900,37.47876,13.0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Meta de la Etapa</name>
+      <styleUrl>#rojo</styleUrl>
+      <Point>
+        <coordinates>-5.98338,37.39956,17.0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Trazado de la Etapa</name>
+      <styleUrl>#lineaTrazado</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+-5.92503,37.24186,39.0
+-5.92503,37.24186,39.0
+-5.92072,37.21880,28.0
+-5.92535,37.20014,25.0
+-5.92482,37.18464,13.0
+-5.92683,37.18344,14.0
+-5.92453,37.18176,15.0
+-5.92531,37.17438,10.0
+-5.92560,37.16744,5.0
+-5.92550,37.16676,6.0
+-5.92500,37.16505,9.0
+-5.92429,37.16286,12.0
+-5.92390,37.15985,12.0
+-5.92104,37.15989,12.0
+-5.91437,37.16217,9.0
+-5.90919,37.16331,12.0
+-5.90550,37.16381,11.0
+-5.90430,37.16402,10.0
+-5.88190,37.17256,12.0
+-5.85227,37.17831,30.0
+-5.81776,37.17890,24.0
+-5.80292,37.18024,29.0
+-5.79604,37.18141,35.0
+-5.79188,37.18546,42.0
+-5.78723,37.18663,49.0
+-5.78444,37.18520,49.0
+-5.78037,37.18496,52.0
+-5.77843,37.18318,50.0
+-5.77811,37.17980,50.0
+-5.77754,37.17524,42.0
+-5.77539,37.17318,45.0
+-5.77623,37.16420,56.0
+-5.77804,37.15855,53.0
+-5.76334,37.16216,58.0
+-5.74473,37.15279,56.0
+-5.71950,37.13631,61.0
+-5.69649,37.12495,95.0
+-5.69160,37.12100,104.0
+-5.68567,37.11172,73.0
+-5.66221,37.09459,97.0
+-5.64388,37.08183,94.0
+-5.63425,37.08042,124.0
+-5.62877,37.07987,135.0
+-5.59767,37.07121,130.0
+-5.57163,37.06603,156.0
+-5.55093,37.06589,162.0
+-5.52796,37.06859,169.0
+-5.50816,37.08671,196.0
+-5.48665,37.09474,166.0
+-5.47226,37.10576,201.0
+-5.46281,37.11552,195.0
+-5.45665,37.11775,217.0
+-5.45354,37.12251,232.0
+-5.46052,37.12455,220.0
+-5.46327,37.12138,218.0
+-5.46929,37.12123,218.0
+-5.47939,37.12056,191.0
+-5.49159,37.12125,177.0
+-5.51325,37.11833,154.0
+-5.54157,37.12546,116.0
+-5.56134,37.12863,108.0
+-5.60369,37.15115,91.0
+-5.62827,37.13934,90.0
+-5.63904,37.15094,92.0
+-5.64640,37.17466,79.0
+-5.69206,37.21462,66.0
+-5.75178,37.26441,48.0
+-5.78488,37.29214,46.0
+-5.79364,37.29946,48.0
+-5.80245,37.31015,28.0
+-5.81313,37.32318,61.0
+-5.81528,37.32802,59.0
+-5.81983,37.32799,58.0
+-5.82547,37.32926,67.0
+-5.83048,37.33082,54.0
+-5.83972,37.33536,64.0
+-5.83852,37.33911,61.0
+-5.83378,37.34043,68.0
+-5.82874,37.34258,81.0
+-5.82538,37.34685,93.0
+-5.79904,37.35572,101.0
+-5.78002,37.36282,132.0
+-5.76677,37.36664,128.0
+-5.76939,37.37500,133.0
+-5.75805,37.38765,141.0
+-5.74753,37.39171,140.0
+-5.73978,37.39295,134.0
+-5.72965,37.39963,153.0
+-5.71769,37.40832,151.0
+-5.70723,37.40319,185.0
+-5.70495,37.41161,166.0
+-5.69325,37.42329,181.0
+-5.67951,37.43608,197.0
+-5.66761,37.44780,199.0
+-5.66044,37.45598,205.0
+-5.65337,37.46332,212.0
+-5.64831,37.46800,222.0
+-5.64886,37.47340,213.0
+-5.64929,37.47692,192.0
+-5.65276,37.48004,183.0
+-5.65872,37.48235,167.0
+-5.67774,37.49007,124.0
+-5.71302,37.50157,96.0
+-5.72489,37.50242,88.0
+-5.73529,37.50407,86.0
+-5.74863,37.50282,80.0
+-5.75941,37.50461,78.0
+-5.77020,37.50472,68.0
+-5.78167,37.50634,61.0
+-5.79277,37.50886,59.0
+-5.81353,37.51196,53.0
+-5.83819,37.52302,32.0
+-5.85028,37.53536,28.0
+-5.85780,37.53938,27.0
+-5.87353,37.52423,23.0
+-5.89265,37.50812,24.0
+-5.90706,37.48877,17.0
+-5.91550,37.48250,17.0
+-5.92900,37.47876,13.0
+-5.93993,37.48107,12.0
+-5.94348,37.48191,13.0
+-5.94656,37.48205,13.0
+-5.95001,37.48497,12.0
+-5.94966,37.48601,12.0
+-5.95792,37.48526,9.0
+-5.96564,37.48715,9.0
+-5.97624,37.48895,10.0
+-5.97784,37.48814,10.0
+-5.97850,37.48544,10.0
+-5.97898,37.48029,9.0
+-5.97512,37.47435,7.0
+-5.97506,37.45698,8.0
+-5.97707,37.44881,9.0
+-5.98030,37.43135,8.0
+-5.98228,37.42484,9.0
+-5.98335,37.42104,7.0
+-5.98885,37.41338,8.0
+-5.99422,37.40555,7.0
+-5.99426,37.40366,12.0
+-5.98812,37.40310,13.0
+-5.98338,37.39956,17.0
+-5.98338,37.39956,17.0
+</coordinates>
+      </LineString>
+    </Placemark>
+  </Document>
+</kml>

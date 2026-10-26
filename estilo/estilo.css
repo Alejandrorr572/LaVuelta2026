@@ -1,0 +1,131 @@
+/* ***************************************/
+/*             LaVuelta2026              */
+/*          Estilos generales            */
+/* ***************************************/
+/*    DATOS ESTUDIANTE                   */
+/* --------------------------------------*/
+/*  Nombre y Apellidos: Alejandro Rivada Rodríguez */
+/*  Correo electrónico (uniovi): UO295528@uniovi.es */
+/*  Grupo de laboratorio:                */
+/* ***************************************/
+
+/* Gama cromática
+   Color principal MARRÓN #684B41
+       o Contraste de 7.04:1 con color secundario (AAA)
+       o Contraste de 7.86:1 con color blanco (AAA)
+       o Contraste de 2.67:1 con color negro (NO CONTRASTA, se descarta)
+   Color secundario ROSADO #F9F0F5
+       o Contraste de 7.04:1 con color principal (AAA)
+       o Contraste de 18.81:1 con color negro (AAA)
+       o Contraste de 1.12:1 con color blanco (NO CONTRASTA, se descarta)
+   Color blanco #FFFFFF
+       o Contraste de 7.86:1 con color principal (AAA)
+       o Contraste de 21:1 con color negro (AAA)
+   Color negro #000000
+       o Contraste de 18.81:1 con color secundario (AAA)
+       o Contraste de 21:1 con color blanco (AAA)
+*/
+
+/* Especificidad: 010 */
+:root {
+    --color-principal: #684B41;
+    --color-secundario: #F9F0F5;
+    --color-negro: #000000;
+    --color-blanco: #FFFFFF;
+}
+
+/* Especificidad: 001 */
+body {
+    font-family: Verdana, Tahoma, sans-serif;
+    color: var(--color-negro);
+    background-color: var(--color-blanco);
+}
+
+/* Especificidad: 001, 001 */
+header,
+footer {
+    color: var(--color-blanco);
+    background-color: var(--color-principal);
+}
+
+/* Especificidad: 002, 002 */
+header a,
+footer a {
+    color: var(--color-blanco); /*ADVERTENCIA: color de fondo heredado de header y footer --color-principal */
+    text-decoration: none;
+}
+
+/* Especificidad: 012 */
+header a[aria-current="page"] {
+    color: var(--color-principal);
+    background-color: var(--color-blanco);
+    font-weight: bold;
+}
+
+/* Especificidad: 003 */
+header + nav > ol {
+    list-style: none;
+    font-size: 0.8em;
+    padding-left: 0;
+}
+
+/* Especificidad: 004 */
+header + nav > ol > li {
+    display: inline;
+}
+
+/* Especificidad: 014 */
+header + nav > ol > li:last-child {
+    font-weight: bold;
+}
+
+/* Especificidad: 014, 014 */
+section:has(picture) > ul > li:first-child,
+section:has(picture) > ul > li:nth-child(3) {
+    font-size: 1.5em;
+}
+
+/* Especificidad: 014, 014 */
+section:has(picture) > ul > li:first-child,
+section:has(picture) > ul > li:nth-child(4) {
+    font-weight: bold;
+}
+
+/* Especificidad: 001, 001, 001, 001, 001 */
+h2,
+h3,
+h4,
+h5,
+h6 {
+    color: var(--color-principal);
+    background-color: var(--color-blanco);
+}
+
+/* Especificidad: 001 */
+th {
+    color: var(--color-negro);
+    background-color: var(--color-secundario);
+}
+
+/* Especificidad: 001 */
+table {
+    border-collapse: collapse;
+}
+
+/* Especificidad: 001 */
+caption {
+    font-weight: bold;
+    padding-bottom: 0.5em;
+}
+
+/* Especificidad: 001, 001 */
+th,
+td {
+    border: 0.1em solid var(--color-principal);
+    padding: 0.3em 0.8em;
+}
+
+/* Especificidad: 001 */
+td {
+    text-align: center;
+}
