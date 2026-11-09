@@ -16,10 +16,11 @@ body {
     display: grid;
     grid-template-areas:
         "cabecera"
+        "buscador"
         "migas"
         "contenido"
         "pie";
-    grid-template-rows: auto auto 1fr auto;
+    grid-template-rows: auto auto auto 1fr auto;
 }
 
 /* Especificidad: 001 */
@@ -31,13 +32,27 @@ header {
     padding: 0 1em;
 }
 
+/* Especificidad: 002 */
+header > button {
+    display: none;
+}
+
 /* Especificidad: 003 */
 header > nav > a {
     padding: 0.2em 0.4em;
 }
 
+/* Especificidad: 001 */
+search {
+    grid-area: buscador;
+    justify-self: end;
+    padding: 0.3em;
+    margin: 0.5em 1em 0.5em 0;
+    border: 0.1em solid var(--color-principal);
+}
+
 /* Especificidad: 003 */
-body > header + nav {
+body > search + nav {
     grid-area: migas;
 }
 
@@ -140,15 +155,28 @@ form > fieldset > button {
     }
 
     /* Especificidad: 002 */
+    header > button {
+        display: block; /*ADVERTENCIA: redefinición de la propiedad con valor original none */
+        margin-bottom: 0.5em;
+    }
+
+    /* Especificidad: 002 */
     header > nav {
         align-self: stretch;
-        display: flex;
+        display: none;
         flex-wrap: wrap;
         justify-content: space-evenly;
     }
 
+    /* Especificidad: 011 */
+    nav.abierto {
+        display: flex;
+        flex-direction: column;
+        gap: 1em;
+    }
+
     /* Especificidad: 003 */
-    body > header + nav {
+    body > search + nav {
         display: none;
     }
 
@@ -160,9 +188,23 @@ form > fieldset > button {
 
 @media (max-width: 768px) {
     /* Especificidad: 002 */
+    header > button {
+        display: block; /*ADVERTENCIA: redefinición de la propiedad con valor original block */
+        margin-bottom: 0.5em; /*ADVERTENCIA: redefinición de la propiedad con valor original 0.5em */
+    }
+
+    /* Especificidad: 002 */
     header > nav {
+        display: none; /*ADVERTENCIA: redefinición de la propiedad con valor original none */
         flex-direction: column;
         align-items: center;
+    }
+
+    /* Especificidad: 011 */
+    nav.abierto {
+        display: flex; /*ADVERTENCIA: redefinición de la propiedad con valor original flex */
+        flex-direction: column; /*ADVERTENCIA: redefinición de la propiedad con valor original column */
+        gap: 1em; /*ADVERTENCIA: redefinición de la propiedad con valor original 1em */
     }
 
     /* Especificidad: 003 */
