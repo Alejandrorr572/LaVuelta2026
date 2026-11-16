@@ -223,4 +223,10 @@ form > fieldset > button {
     video {
         height: auto;
     }
+
+    /* Especificidad: 003 */
+    article h2 + img {
+        width: 100%;
+        height: auto;
+    }
 }
