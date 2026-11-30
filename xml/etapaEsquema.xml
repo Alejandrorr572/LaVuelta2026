@@ -72,78 +72,6 @@
             <distancia unidades="km">0.0</distancia>
         </punto>
         <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.92072</longitud>
-                <latitud unidades="grados">37.21880</latitud>
-                <altitud unidades="metros">28.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">2.7</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.92535</longitud>
-                <latitud unidades="grados">37.20014</latitud>
-                <altitud unidades="metros">25.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">4.8</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.92482</longitud>
-                <latitud unidades="grados">37.18464</latitud>
-                <altitud unidades="metros">13.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">6.5</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.92683</longitud>
-                <latitud unidades="grados">37.18344</latitud>
-                <altitud unidades="metros">14.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">6.8</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.92453</longitud>
-                <latitud unidades="grados">37.18176</latitud>
-                <altitud unidades="metros">15.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">7.1</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.92531</longitud>
-                <latitud unidades="grados">37.17438</latitud>
-                <altitud unidades="metros">10.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">7.9</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.92560</longitud>
-                <latitud unidades="grados">37.16744</latitud>
-                <altitud unidades="metros">5.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">8.7</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.92550</longitud>
-                <latitud unidades="grados">37.16676</latitud>
-                <altitud unidades="metros">6.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">8.8</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.92500</longitud>
-                <latitud unidades="grados">37.16505</latitud>
-                <altitud unidades="metros">9.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">9.0</distancia>
-        </punto>
-        <punto>
             <nombre>Los Palacios y Villafranca</nombre>
             <coordenadas>
                 <longitud unidades="grados">-5.92429</longitud>
@@ -151,86 +79,6 @@
                 <altitud unidades="metros">12.0</altitud>
             </coordenadas>
             <distancia unidades="km">9.2</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.92390</longitud>
-                <latitud unidades="grados">37.15985</latitud>
-                <altitud unidades="metros">12.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">9.6</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.92104</longitud>
-                <latitud unidades="grados">37.15989</latitud>
-                <altitud unidades="metros">12.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">9.9</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.91437</longitud>
-                <latitud unidades="grados">37.16217</latitud>
-                <altitud unidades="metros">9.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">10.5</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.90919</longitud>
-                <latitud unidades="grados">37.16331</latitud>
-                <altitud unidades="metros">12.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">11.0</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.90550</longitud>
-                <latitud unidades="grados">37.16381</latitud>
-                <altitud unidades="metros">11.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">11.3</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.90430</longitud>
-                <latitud unidades="grados">37.16402</latitud>
-                <altitud unidades="metros">10.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">11.4</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.88190</longitud>
-                <latitud unidades="grados">37.17256</latitud>
-                <altitud unidades="metros">12.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">13.6</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.85227</longitud>
-                <latitud unidades="grados">37.17831</latitud>
-                <altitud unidades="metros">30.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">16.3</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.81776</longitud>
-                <latitud unidades="grados">37.17890</latitud>
-                <altitud unidades="metros">24.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">19.4</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.80292</longitud>
-                <latitud unidades="grados">37.18024</latitud>
-                <altitud unidades="metros">29.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">20.8</distancia>
         </punto>
         <punto>
             <nombre>Utrera</nombre>
@@ -243,115 +91,11 @@
         </punto>
         <punto>
             <coordenadas>
-                <longitud unidades="grados">-5.79188</longitud>
-                <latitud unidades="grados">37.18546</latitud>
-                <altitud unidades="metros">42.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">22.0</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.78723</longitud>
-                <latitud unidades="grados">37.18663</latitud>
-                <altitud unidades="metros">49.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">22.5</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.78444</longitud>
-                <latitud unidades="grados">37.18520</latitud>
-                <altitud unidades="metros">49.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">22.8</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.78037</longitud>
-                <latitud unidades="grados">37.18496</latitud>
-                <altitud unidades="metros">52.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">23.2</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.77843</longitud>
-                <latitud unidades="grados">37.18318</latitud>
-                <altitud unidades="metros">50.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">23.4</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.77811</longitud>
-                <latitud unidades="grados">37.17980</latitud>
-                <altitud unidades="metros">50.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">23.8</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.77754</longitud>
-                <latitud unidades="grados">37.17524</latitud>
-                <altitud unidades="metros">42.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">24.3</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.77539</longitud>
-                <latitud unidades="grados">37.17318</latitud>
-                <altitud unidades="metros">45.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">24.7</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.77623</longitud>
-                <latitud unidades="grados">37.16420</latitud>
-                <altitud unidades="metros">56.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">25.7</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.77804</longitud>
-                <latitud unidades="grados">37.15855</latitud>
-                <altitud unidades="metros">53.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">26.5</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.76334</longitud>
-                <latitud unidades="grados">37.16216</latitud>
-                <altitud unidades="metros">58.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">27.9</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.74473</longitud>
-                <latitud unidades="grados">37.15279</latitud>
-                <altitud unidades="metros">56.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">29.9</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
                 <longitud unidades="grados">-5.71950</longitud>
                 <latitud unidades="grados">37.13631</latitud>
                 <altitud unidades="metros">61.0</altitud>
             </coordenadas>
             <distancia unidades="km">32.8</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.69649</longitud>
-                <latitud unidades="grados">37.12495</latitud>
-                <altitud unidades="metros">95.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">35.3</distancia>
         </punto>
         <punto>
             <coordenadas>
@@ -370,14 +114,6 @@
             <distancia unidades="km">37.1</distancia>
         </punto>
         <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.66221</longitud>
-                <latitud unidades="grados">37.09459</latitud>
-                <altitud unidades="metros">97.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">40.1</distancia>
-        </punto>
-        <punto>
             <nombre>El Coronil</nombre>
             <coordenadas>
                 <longitud unidades="grados">-5.64388</longitud>
@@ -385,14 +121,6 @@
                 <altitud unidades="metros">94.0</altitud>
             </coordenadas>
             <distancia unidades="km">42.3</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.63425</longitud>
-                <latitud unidades="grados">37.08042</latitud>
-                <altitud unidades="metros">124.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">43.2</distancia>
         </punto>
         <punto>
             <coordenadas>
@@ -409,22 +137,6 @@
                 <altitud unidades="metros">130.0</altitud>
             </coordenadas>
             <distancia unidades="km">46.8</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.57163</longitud>
-                <latitud unidades="grados">37.06603</latitud>
-                <altitud unidades="metros">156.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">49.3</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.55093</longitud>
-                <latitud unidades="grados">37.06589</latitud>
-                <altitud unidades="metros">162.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">51.3</distancia>
         </punto>
         <punto>
             <nombre>Caleras de la Sierra</nombre>
@@ -470,14 +182,6 @@
         </punto>
         <punto>
             <coordenadas>
-                <longitud unidades="grados">-5.45665</longitud>
-                <latitud unidades="grados">37.11775</latitud>
-                <altitud unidades="metros">217.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">63.0</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
                 <longitud unidades="grados">-5.45354</longitud>
                 <latitud unidades="grados">37.12251</latitud>
                 <altitud unidades="metros">232.0</altitud>
@@ -486,67 +190,11 @@
         </punto>
         <punto>
             <coordenadas>
-                <longitud unidades="grados">-5.46052</longitud>
-                <latitud unidades="grados">37.12455</latitud>
-                <altitud unidades="metros">220.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">64.6</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.46327</longitud>
-                <latitud unidades="grados">37.12138</latitud>
-                <altitud unidades="metros">218.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">65.1</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.46929</longitud>
-                <latitud unidades="grados">37.12123</latitud>
-                <altitud unidades="metros">218.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">65.6</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.47939</longitud>
-                <latitud unidades="grados">37.12056</latitud>
-                <altitud unidades="metros">191.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">66.5</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.49159</longitud>
-                <latitud unidades="grados">37.12125</latitud>
-                <altitud unidades="metros">177.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">67.7</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.51325</longitud>
-                <latitud unidades="grados">37.11833</latitud>
-                <altitud unidades="metros">154.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">69.7</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
                 <longitud unidades="grados">-5.54157</longitud>
                 <latitud unidades="grados">37.12546</latitud>
                 <altitud unidades="metros">116.0</altitud>
             </coordenadas>
             <distancia unidades="km">72.4</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.56134</longitud>
-                <latitud unidades="grados">37.12863</latitud>
-                <altitud unidades="metros">108.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">74.2</distancia>
         </punto>
         <punto>
             <coordenadas>
@@ -566,43 +214,11 @@
         </punto>
         <punto>
             <coordenadas>
-                <longitud unidades="grados">-5.63904</longitud>
-                <latitud unidades="grados">37.15094</latitud>
-                <altitud unidades="metros">92.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">83.2</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
                 <longitud unidades="grados">-5.64640</longitud>
                 <latitud unidades="grados">37.17466</latitud>
                 <altitud unidades="metros">79.0</altitud>
             </coordenadas>
             <distancia unidades="km">86.0</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.69206</longitud>
-                <latitud unidades="grados">37.21462</latitud>
-                <altitud unidades="metros">66.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">92.0</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.75178</longitud>
-                <latitud unidades="grados">37.26441</latitud>
-                <altitud unidades="metros">48.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">99.6</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.78488</longitud>
-                <latitud unidades="grados">37.29214</latitud>
-                <altitud unidades="metros">46.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">103.9</distancia>
         </punto>
         <punto>
             <coordenadas>
@@ -631,83 +247,11 @@
         </punto>
         <punto>
             <coordenadas>
-                <longitud unidades="grados">-5.81528</longitud>
-                <latitud unidades="grados">37.32802</latitud>
-                <altitud unidades="metros">59.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">108.8</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.81983</longitud>
-                <latitud unidades="grados">37.32799</latitud>
-                <altitud unidades="metros">58.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">109.3</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.82547</longitud>
-                <latitud unidades="grados">37.32926</latitud>
-                <altitud unidades="metros">67.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">109.8</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.83048</longitud>
-                <latitud unidades="grados">37.33082</latitud>
-                <altitud unidades="metros">54.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">110.3</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.83972</longitud>
-                <latitud unidades="grados">37.33536</latitud>
-                <altitud unidades="metros">64.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">111.3</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
                 <longitud unidades="grados">-5.83852</longitud>
                 <latitud unidades="grados">37.33911</latitud>
                 <altitud unidades="metros">61.0</altitud>
             </coordenadas>
             <distancia unidades="km">111.9</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.83378</longitud>
-                <latitud unidades="grados">37.34043</latitud>
-                <altitud unidades="metros">68.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">112.3</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.82874</longitud>
-                <latitud unidades="grados">37.34258</latitud>
-                <altitud unidades="metros">81.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">112.9</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.82538</longitud>
-                <latitud unidades="grados">37.34685</latitud>
-                <altitud unidades="metros">93.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">113.4</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.79904</longitud>
-                <latitud unidades="grados">37.35572</latitud>
-                <altitud unidades="metros">101.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">116.0</distancia>
         </punto>
         <punto>
             <nombre>Mairena del Alcor</nombre>
@@ -719,22 +263,6 @@
             <distancia unidades="km">117.9</distancia>
         </punto>
         <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.76677</longitud>
-                <latitud unidades="grados">37.36664</latitud>
-                <altitud unidades="metros">128.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">119.2</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.76939</longitud>
-                <latitud unidades="grados">37.37500</latitud>
-                <altitud unidades="metros">133.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">120.2</distancia>
-        </punto>
-        <punto>
             <nombre>El Viso del Alcor</nombre>
             <coordenadas>
                 <longitud unidades="grados">-5.75805</longitud>
@@ -742,30 +270,6 @@
                 <altitud unidades="metros">141.0</altitud>
             </coordenadas>
             <distancia unidades="km">122.1</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.74753</longitud>
-                <latitud unidades="grados">37.39171</latitud>
-                <altitud unidades="metros">140.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">123.2</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.73978</longitud>
-                <latitud unidades="grados">37.39295</latitud>
-                <altitud unidades="metros">134.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">123.9</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.72965</longitud>
-                <latitud unidades="grados">37.39963</latitud>
-                <altitud unidades="metros">153.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">125.1</distancia>
         </punto>
         <punto>
             <coordenadas>
@@ -792,14 +296,6 @@
             <distancia unidades="km">128.8</distancia>
         </punto>
         <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.69325</longitud>
-                <latitud unidades="grados">37.42329</latitud>
-                <altitud unidades="metros">181.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">130.5</distancia>
-        </punto>
-        <punto>
             <nombre>Carmona</nombre>
             <coordenadas>
                 <longitud unidades="grados">-5.67951</longitud>
@@ -807,30 +303,6 @@
                 <altitud unidades="metros">197.0</altitud>
             </coordenadas>
             <distancia unidades="km">132.4</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.66761</longitud>
-                <latitud unidades="grados">37.44780</latitud>
-                <altitud unidades="metros">199.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">134.1</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.66044</longitud>
-                <latitud unidades="grados">37.45598</latitud>
-                <altitud unidades="metros">205.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">135.2</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.65337</longitud>
-                <latitud unidades="grados">37.46332</latitud>
-                <altitud unidades="metros">212.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">136.3</distancia>
         </punto>
         <punto>
             <coordenadas>
@@ -842,35 +314,11 @@
         </punto>
         <punto>
             <coordenadas>
-                <longitud unidades="grados">-5.64886</longitud>
-                <latitud unidades="grados">37.47340</latitud>
-                <altitud unidades="metros">213.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">137.7</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.64929</longitud>
-                <latitud unidades="grados">37.47692</latitud>
-                <altitud unidades="metros">192.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">138.2</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
                 <longitud unidades="grados">-5.65276</longitud>
                 <latitud unidades="grados">37.48004</latitud>
                 <altitud unidades="metros">183.0</altitud>
             </coordenadas>
             <distancia unidades="km">138.7</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.65872</longitud>
-                <latitud unidades="grados">37.48235</latitud>
-                <altitud unidades="metros">167.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">139.3</distancia>
         </punto>
         <punto>
             <coordenadas>
@@ -890,62 +338,6 @@
         </punto>
         <punto>
             <coordenadas>
-                <longitud unidades="grados">-5.72489</longitud>
-                <latitud unidades="grados">37.50242</latitud>
-                <altitud unidades="metros">88.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">145.8</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.73529</longitud>
-                <latitud unidades="grados">37.50407</latitud>
-                <altitud unidades="metros">86.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">146.7</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.74863</longitud>
-                <latitud unidades="grados">37.50282</latitud>
-                <altitud unidades="metros">80.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">147.9</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.75941</longitud>
-                <latitud unidades="grados">37.50461</latitud>
-                <altitud unidades="metros">78.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">148.9</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.77020</longitud>
-                <latitud unidades="grados">37.50472</latitud>
-                <altitud unidades="metros">68.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">149.9</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.78167</longitud>
-                <latitud unidades="grados">37.50634</latitud>
-                <altitud unidades="metros">61.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">150.9</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.79277</longitud>
-                <latitud unidades="grados">37.50886</latitud>
-                <altitud unidades="metros">59.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">151.9</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
                 <longitud unidades="grados">-5.81353</longitud>
                 <latitud unidades="grados">37.51196</latitud>
                 <altitud unidades="metros">53.0</altitud>
@@ -954,59 +346,11 @@
         </punto>
         <punto>
             <coordenadas>
-                <longitud unidades="grados">-5.83819</longitud>
-                <latitud unidades="grados">37.52302</latitud>
-                <altitud unidades="metros">32.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">156.6</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.85028</longitud>
-                <latitud unidades="grados">37.53536</latitud>
-                <altitud unidades="metros">28.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">158.4</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
                 <longitud unidades="grados">-5.85780</longitud>
                 <latitud unidades="grados">37.53938</latitud>
                 <altitud unidades="metros">27.0</altitud>
             </coordenadas>
             <distancia unidades="km">159.3</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.87353</longitud>
-                <latitud unidades="grados">37.52423</latitud>
-                <altitud unidades="metros">23.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">161.5</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.89265</longitud>
-                <latitud unidades="grados">37.50812</latitud>
-                <altitud unidades="metros">24.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">163.9</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.90706</longitud>
-                <latitud unidades="grados">37.48877</latitud>
-                <altitud unidades="metros">17.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">166.5</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.91550</longitud>
-                <latitud unidades="grados">37.48250</latitud>
-                <altitud unidades="metros">17.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">167.5</distancia>
         </punto>
         <punto>
             <nombre>La Rinconada</nombre>
@@ -1019,171 +363,11 @@
         </punto>
         <punto>
             <coordenadas>
-                <longitud unidades="grados">-5.93993</longitud>
-                <latitud unidades="grados">37.48107</latitud>
-                <altitud unidades="metros">12.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">169.8</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.94348</longitud>
-                <latitud unidades="grados">37.48191</latitud>
-                <altitud unidades="metros">13.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">170.1</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.94656</longitud>
-                <latitud unidades="grados">37.48205</latitud>
-                <altitud unidades="metros">13.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">170.4</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.95001</longitud>
-                <latitud unidades="grados">37.48497</latitud>
-                <altitud unidades="metros">12.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">171.1</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.94966</longitud>
-                <latitud unidades="grados">37.48601</latitud>
-                <altitud unidades="metros">12.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">171.3</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.95792</longitud>
-                <latitud unidades="grados">37.48526</latitud>
-                <altitud unidades="metros">9.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">172.1</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.96564</longitud>
-                <latitud unidades="grados">37.48715</latitud>
-                <altitud unidades="metros">9.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">172.8</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.97624</longitud>
-                <latitud unidades="grados">37.48895</latitud>
-                <altitud unidades="metros">10.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">173.8</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
                 <longitud unidades="grados">-5.97784</longitud>
                 <latitud unidades="grados">37.48814</latitud>
                 <altitud unidades="metros">10.0</altitud>
             </coordenadas>
             <distancia unidades="km">174.0</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.97850</longitud>
-                <latitud unidades="grados">37.48544</latitud>
-                <altitud unidades="metros">10.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">174.4</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.97898</longitud>
-                <latitud unidades="grados">37.48029</latitud>
-                <altitud unidades="metros">9.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">174.9</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.97512</longitud>
-                <latitud unidades="grados">37.47435</latitud>
-                <altitud unidades="metros">7.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">175.7</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.97506</longitud>
-                <latitud unidades="grados">37.45698</latitud>
-                <altitud unidades="metros">8.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">177.8</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.97707</longitud>
-                <latitud unidades="grados">37.44881</latitud>
-                <altitud unidades="metros">9.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">178.8</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.98030</longitud>
-                <latitud unidades="grados">37.43135</latitud>
-                <altitud unidades="metros">8.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">180.7</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.98228</longitud>
-                <latitud unidades="grados">37.42484</latitud>
-                <altitud unidades="metros">9.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">181.5</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.98335</longitud>
-                <latitud unidades="grados">37.42104</latitud>
-                <altitud unidades="metros">7.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">181.9</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.98885</longitud>
-                <latitud unidades="grados">37.41338</latitud>
-                <altitud unidades="metros">8.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">182.9</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.99422</longitud>
-                <latitud unidades="grados">37.40555</latitud>
-                <altitud unidades="metros">7.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">183.9</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.99426</longitud>
-                <latitud unidades="grados">37.40366</latitud>
-                <altitud unidades="metros">12.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">184.3</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.98812</longitud>
-                <latitud unidades="grados">37.40310</latitud>
-                <altitud unidades="metros">13.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">184.9</distancia>
         </punto>
         <punto>
             <coordenadas>
