@@ -22,14 +22,14 @@
             <referencia>https://www.lavuelta.es/es/etapa-17#descubre-las-rutas-de-la-vuelta</referencia>
         </referencias>
         <galeria_fotografias>
-            <fotografia fuente="../multimedia/image/salida.jpg" />
-            <fotografia fuente="../multimedia/image/meta.jpg" />
+            <fotografia fuente="multimedia/image/salida.jpg" />
+            <fotografia fuente="multimedia/image/meta.jpg" />
         </galeria_fotografias>
         <galeria_videos>
-            <video fuente="../multimedia/video/salida.mp4" />
+            <video fuente="multimedia/video/salida.mp4" />
         </galeria_videos>
         <galeria_sonidos>
-            <sonido fuente="../multimedia/audio/podcast.mp3" />
+            <sonido fuente="multimedia/audio/podcast.mp3" />
         </galeria_sonidos>
     </galerias>
 

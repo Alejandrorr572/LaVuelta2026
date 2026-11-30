@@ -46,11 +46,9 @@ class Noticias {
                 .attr({ href: noticia.enlace, title: "Noticia completa en " + noticia.fuente })
                 .text("Leer en " + noticia.fuente);
 
-            const articulo = $("<article>");
-            articulo.append($("<h4>").text(noticia.titular));
-            articulo.append($("<p>").text(noticia.entradilla));
-            articulo.append($("<p>").append(enlace));
-            seccion.append(articulo);
+            seccion.append($("<h4>").text(noticia.titular));
+            seccion.append($("<p>").text(noticia.entradilla));
+            seccion.append($("<p>").append(enlace));
         });
 
         $("main").append(seccion);

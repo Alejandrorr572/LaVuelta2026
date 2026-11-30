@@ -103,12 +103,12 @@ class Ciudad {
         }));
 
         const lista = $("<ul>");
-        lista.append($("<li>").text("Temperatura actual: " + datos.temperatura + " ºC"));
-        lista.append($("<li>").text("Sensación térmica: " + datos.sensacion + " ºC"));
+        lista.append($("<li>").text("Temperatura actual: " + datos.temperatura + " °C"));
+        lista.append($("<li>").text("Sensación térmica: " + datos.sensacion + " °C"));
         lista.append($("<li>").text("Humedad: " + datos.humedad + " %"));
         lista.append($("<li>").text("Presión atmosférica: " + datos.presion + " hPa"));
         lista.append($("<li>").text("Velocidad del viento: " + datos.velocidadViento + " m/s"));
-        lista.append($("<li>").text("Dirección del viento: " + datos.direccionViento + "º (" + datos.codigoViento + ")"));
+        lista.append($("<li>").text("Dirección del viento: " + datos.direccionViento + "° (" + datos.codigoViento + ")"));
         lista.append($("<li>").text("Salida del sol: " + datos.salidaSol));
         lista.append($("<li>").text("Puesta del sol: " + datos.puestaSol));
         seccion.append(lista);

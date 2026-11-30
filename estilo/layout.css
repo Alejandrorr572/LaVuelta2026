@@ -148,6 +148,12 @@ form > fieldset > button {
     align-self: center;
 }
 
+/* Especificidad: 002 */
+main > div {
+    width: 80%;
+    height: 25em;
+}
+
 @media (max-width: 1024px) {
     /* Especificidad: 001 */
     header {
@@ -228,5 +234,16 @@ form > fieldset > button {
     article h2 + img {
         width: 100%;
         height: auto;
+    }
+
+    /* Especificidad: 002 */
+    section > img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    /* Especificidad: 002 */
+    main > div {
+        width: 100%; /*ADVERTENCIA: redefinición de la propiedad con valor original 80% */
     }
 }
