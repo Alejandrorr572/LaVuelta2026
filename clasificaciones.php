@@ -1,3 +1,11 @@
+<?php
+declare(strict_types=1);
+
+require_once 'php/controladorClasificaciones.php';
+
+$controlador = new ControladorClasificaciones();
+$contenidoMain = $controlador->obtenerContenidoMain();
+?>
 <!DOCTYPE HTML>
 
 <html lang="es">
@@ -26,7 +34,7 @@
 </head>
 
 <body>
-   <!-- contenido de clasificaciones.html  -->
+   <!-- contenido de clasificaciones.php  -->
     <header>
         <h1><a href="index.html" title="Página principal de La Vuelta 2026">LaVuelta2026</a></h1>
         <button type="button" aria-label="Abrir menú de navegación" aria-expanded="false">☰</button>
@@ -36,16 +44,20 @@
         <a href="equipo.html" title="Información del equipo">Equipo</a>
         <a href="etapa.html" title="Información de la etapa asignada">Etapa</a>
         <a href="meteorologia.html" title="Información del tiempo para la etapa">Meteorología</a>
-        <a href="clasificaciones.html" aria-current="page" title="Clasificaciones de la etapa y generales">Clasificaciones</a>
+        <a href="clasificaciones.php" aria-current="page" title="Clasificaciones de la etapa y generales">Clasificaciones</a>
         <a href="juegos.html" title="Juegos interactivos de la etapa">Juegos</a>
         <a href="ayuda.html" title="Ayuda general sobre el uso del sitio web">Ayuda</a>
         </nav>
     </header>
 
-    <search aria-label="Buscador">
-        <label for="busqueda"><img src="multimedia/image/buscador.png" width="16" height="16" alt="icono lupa" /></label>
-        <input type="search" id="busqueda" aria-label="Buscar" placeholder="Buscar…" />
-    </search>
+    <!-- Herramientas -->
+    <div>
+        <search aria-label="Buscador">
+            <label for="busqueda"><img src="multimedia/image/buscador.png" width="16" height="16" alt="icono lupa" /></label>
+            <input type="search" id="busqueda" aria-label="Buscar" placeholder="Buscar…" />
+        </search>
+        <a href="php/admin.php" title="Zona privada de administración de la base de datos"><img src="multimedia/admin.png" alt="icono admin" width="16" height="16" /> Admin</a>
+    </div>
 
     <nav aria-label="migas">
         <ol>
@@ -56,7 +68,7 @@
     </nav>
 
     <main>
-        <h2>Clasificaciones</h2>
+        <?= $contenidoMain ?>
     </main>
 
     <footer>

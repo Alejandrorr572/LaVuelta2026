@@ -16,7 +16,7 @@ body {
     display: grid;
     grid-template-areas:
         "cabecera"
-        "buscador"
+        "herramientas"
         "migas"
         "contenido"
         "pie";
@@ -42,23 +42,31 @@ header > nav > a {
     padding: 0.2em 0.4em;
 }
 
+/* Especificidad: 002 */
+div:has(search) {
+    grid-area: herramientas;
+    justify-self: end;
+    display: flex;
+    align-items: center;
+    gap: 1em;
+    margin: 0.5em 1em 0.5em 0;
+}
+
 /* Especificidad: 001 */
 search {
-    grid-area: buscador;
-    justify-self: end;
-    padding: 0.3em;
-    margin: 0.5em 1em 0.5em 0;
     border: 0.1em solid var(--color-principal);
 }
 
-/* Especificidad: 003 */
-body > search + nav {
+/* Especificidad: 004 */
+body > div:has(search) + nav {
     grid-area: migas;
+    padding: 0 1em;
 }
 
 /* Especificidad: 001 */
 main {
     grid-area: contenido;
+    padding: 0 1em 1.5em 1em;
 }
 
 /* Especificidad: 001 */
@@ -105,6 +113,7 @@ section:has(video) {
     display: flex;
     flex-direction: column;
     align-items: flex-start;
+    gap: 1em;
 }
 
 /* Especificidad: 003 */
@@ -155,8 +164,9 @@ main > div {
 }
 
 @media (max-width: 1024px) {
-    /* Especificidad: 001 */
-    header {
+    /* Especificidad: 001, 002 */
+    header,
+    div:has(search) {
         flex-direction: column;
     }
 
@@ -181,8 +191,8 @@ main > div {
         gap: 1em;
     }
 
-    /* Especificidad: 003 */
-    body > search + nav {
+    /* Especificidad: 004 */
+    body > div:has(search) + nav {
         display: none;
     }
 
@@ -193,6 +203,12 @@ main > div {
 }
 
 @media (max-width: 768px) {
+    /* Especificidad: 001, 002 */
+    header,
+    div:has(search) {
+        flex-direction: column; /*ADVERTENCIA: redefinición de la propiedad con valor original column */
+    }
+
     /* Especificidad: 002 */
     header > button {
         display: block; /*ADVERTENCIA: redefinición de la propiedad con valor original block */

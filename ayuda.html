@@ -36,16 +36,20 @@
         <a href="equipo.html" title="Información del equipo">Equipo</a>
         <a href="etapa.html" title="Información de la etapa asignada">Etapa</a>
         <a href="meteorologia.html" title="Información del tiempo para la etapa">Meteorología</a>
-        <a href="clasificaciones.html" title="Clasificaciones de la etapa y generales">Clasificaciones</a>
+        <a href="clasificaciones.php" title="Clasificaciones de la etapa y generales">Clasificaciones</a>
         <a href="juegos.html" title="Juegos interactivos de la etapa">Juegos</a>
         <a href="ayuda.html" aria-current="page" title="Ayuda general sobre el uso del sitio web">Ayuda</a>
         </nav>
     </header>
 
-    <search aria-label="Buscador">
-        <label for="busqueda"><img src="multimedia/image/buscador.png" width="16" height="16" alt="icono lupa" /></label>
-        <input type="search" id="busqueda" aria-label="Buscar" placeholder="Buscar…" />
-    </search>
+    <!-- Herramientas -->
+    <div>
+        <search aria-label="Buscador">
+            <label for="busqueda"><img src="multimedia/image/buscador.png" width="16" height="16" alt="icono lupa" /></label>
+            <input type="search" id="busqueda" aria-label="Buscar" placeholder="Buscar…" />
+        </search>
+        <a href="php/admin.php" title="Zona privada de administración de la base de datos"><img src="multimedia/admin.png" alt="icono admin" width="16" height="16" /> Admin</a>
+    </div>
 
     <nav aria-label="migas">
         <ol>
@@ -92,7 +96,15 @@
 
         <section>
             <h3>Clasificaciones</h3>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+            <p>Esta página muestra las clasificaciones oficiales de La Vuelta 2026 hasta la última etapa cargada en la base de datos. Los datos se generan en el servidor con PHP y se consultan en una base de datos MySQL. El título indica el número de la etapa, las ciudades de salida y llegada y la fecha.</p>
+            <p>Debajo aparecen tres clasificaciones. La "Clasificación de la Etapa" muestra el puesto, el dorsal, el nombre, el país, el equipo y el tiempo de cada corredor en la última etapa. La "Clasificación General Individual" suma los tiempos de todas las etapas, con las bonificaciones y penalizaciones, para los corredores que no han abandonado. La "Clasificación General por Equipos" suma en cada etapa los tiempos de los tres mejores corredores de cada equipo. Al final de cada clasificación hay un enlace "Volver arriba" que lleva al principio de la página.</p>
+            <p>Si todavía no se han cargado datos en la base de datos, la página muestra el aviso "Sin datos disponibles". Los datos se cargan desde la zona de administración.</p>
+        </section>
+
+        <section>
+            <h3>Administración</h3>
+            <p>Junto al buscador aparece el enlace "Admin", que lleva a la zona privada de administración de la base de datos. Para entrar hay que iniciar sesión con un usuario y una contraseña. Una vez dentro se muestra el usuario registrado y el botón "Cerrar sesión".</p>
+            <p>Los botones "Crear BD", "Borrar BD" y "Reinicializar BD" crean la base de datos, la borran o vacían todas sus tablas. Los botones de carga introducen los datos en este orden: las etapas desde un fichero CSV, los equipos y corredores desde un fichero JSON y los abandonos desde un fichero XML. Por último, "Obtener Clasificación etapas (SCRAPER)" pide un número de etapa entre 1 y 21 y descarga de la web oficial de La Vuelta los resultados de todas las etapas hasta esa; los de la etapa 21 se leen de un fichero CSV. El proceso tarda unos segundos, así que no recargue la página mientras se completa. El resultado de cada operación aparece en la sección "Mensajes de las acciones".</p>
         </section>
 
         <section>

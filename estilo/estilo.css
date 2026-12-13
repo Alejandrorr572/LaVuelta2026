@@ -62,20 +62,20 @@ header a[aria-current="page"] {
     font-weight: bold;
 }
 
-/* Especificidad: 003 */
-search + nav > ol {
+/* Especificidad: 004 */
+div:has(search) + nav > ol {
     list-style: none;
     font-size: 0.8em;
     padding-left: 0;
 }
 
-/* Especificidad: 004 */
-search + nav > ol > li {
+/* Especificidad: 005 */
+div:has(search) + nav > ol > li {
     display: inline;
 }
 
-/* Especificidad: 014 */
-search + nav > ol > li:last-child {
+/* Especificidad: 015 */
+div:has(search) + nav > ol > li:last-child {
     font-weight: bold;
 }
 
