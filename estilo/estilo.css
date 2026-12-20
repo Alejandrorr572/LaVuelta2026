@@ -79,6 +79,11 @@ div:has(search) + nav > ol > li:last-child {
     font-weight: bold;
 }
 
+/* Especificidad: 001 */
+search {
+    border: 0.1em solid var(--color-principal);
+}
+
 /* Especificidad: 011 */
 input[type="search"] {
     border: none;
