@@ -66,14 +66,12 @@
       </Point>
     </Placemark>
     <Placemark>
-      <name>Punto en el km 32.8</name>
       <styleUrl>#amarillo</styleUrl>
       <Point>
         <coordinates>-5.71950,37.13631,61.0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
-      <name>Punto en el km 35.9</name>
       <styleUrl>#amarillo</styleUrl>
       <Point>
         <coordinates>-5.69160,37.12100,104.0</coordinates>
@@ -87,7 +85,6 @@
       </Point>
     </Placemark>
     <Placemark>
-      <name>Punto en el km 46.8</name>
       <styleUrl>#amarillo</styleUrl>
       <Point>
         <coordinates>-5.59767,37.07121,130.0</coordinates>
@@ -101,7 +98,6 @@
       </Point>
     </Placemark>
     <Placemark>
-      <name>Punto en el km 56.7</name>
       <styleUrl>#amarillo</styleUrl>
       <Point>
         <coordinates>-5.50816,37.08671,196.0</coordinates>
@@ -115,42 +111,36 @@
       </Point>
     </Placemark>
     <Placemark>
-      <name>Punto en el km 63.7</name>
       <styleUrl>#amarillo</styleUrl>
       <Point>
         <coordinates>-5.45354,37.12251,232.0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
-      <name>Punto en el km 72.4</name>
       <styleUrl>#amarillo</styleUrl>
       <Point>
         <coordinates>-5.54157,37.12546,116.0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
-      <name>Punto en el km 78.8</name>
       <styleUrl>#amarillo</styleUrl>
       <Point>
         <coordinates>-5.60369,37.15115,91.0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
-      <name>Punto en el km 81.4</name>
       <styleUrl>#amarillo</styleUrl>
       <Point>
         <coordinates>-5.62827,37.13934,90.0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
-      <name>Punto en el km 86.0</name>
       <styleUrl>#amarillo</styleUrl>
       <Point>
         <coordinates>-5.64640,37.17466,79.0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
-      <name>Punto en el km 105.0</name>
       <styleUrl>#amarillo</styleUrl>
       <Point>
         <coordinates>-5.79364,37.29946,48.0</coordinates>
@@ -164,7 +154,6 @@
       </Point>
     </Placemark>
     <Placemark>
-      <name>Punto en el km 111.9</name>
       <styleUrl>#amarillo</styleUrl>
       <Point>
         <coordinates>-5.83852,37.33911,61.0</coordinates>
@@ -185,14 +174,12 @@
       </Point>
     </Placemark>
     <Placemark>
-      <name>Punto en el km 126.7</name>
       <styleUrl>#amarillo</styleUrl>
       <Point>
         <coordinates>-5.71769,37.40832,151.0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
-      <name>Punto en el km 127.8</name>
       <styleUrl>#amarillo</styleUrl>
       <Point>
         <coordinates>-5.70723,37.40319,185.0</coordinates>
@@ -206,35 +193,30 @@
       </Point>
     </Placemark>
     <Placemark>
-      <name>Punto en el km 137.0</name>
       <styleUrl>#amarillo</styleUrl>
       <Point>
         <coordinates>-5.64831,37.46800,222.0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
-      <name>Punto en el km 141.2</name>
       <styleUrl>#amarillo</styleUrl>
       <Point>
         <coordinates>-5.67774,37.49007,124.0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
-      <name>Punto en el km 144.7</name>
       <styleUrl>#amarillo</styleUrl>
       <Point>
         <coordinates>-5.71302,37.50157,96.0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
-      <name>Punto en el km 154.0</name>
       <styleUrl>#amarillo</styleUrl>
       <Point>
         <coordinates>-5.81353,37.51196,53.0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
-      <name>Punto en el km 159.3</name>
       <styleUrl>#amarillo</styleUrl>
       <Point>
         <coordinates>-5.85780,37.53938,27.0</coordinates>
@@ -248,7 +230,6 @@
       </Point>
     </Placemark>
     <Placemark>
-      <name>Punto en el km 174.0</name>
       <styleUrl>#amarillo</styleUrl>
       <Point>
         <coordinates>-5.97784,37.48814,10.0</coordinates>

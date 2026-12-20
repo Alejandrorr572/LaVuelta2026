@@ -70,11 +70,11 @@ class GeneradorAltimetria:
     def _generar_svg(self):
         """Construye el árbol DOM del SVG con el perfil, relleno, ejes y textos."""
         ancho_total = 1400
-        alto_total = 600
+        alto_total = 660
         margen_izq = 80
         margen_der = 50
         margen_sup = 50
-        margen_inf = 200
+        margen_inf = 260
 
         ancho_grafico = ancho_total - margen_izq - margen_der
         alto_grafico = alto_total - margen_sup - margen_inf

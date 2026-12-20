@@ -246,7 +246,7 @@
 
   <xs:complexType name="TipoPuntosAnonimos">
     <xs:sequence>
-      <xs:element name="punto" minOccurs="0" maxOccurs="unbounded">
+      <xs:element name="punto" minOccurs="0" maxOccurs="30">
         <xs:complexType>
           <xs:sequence>
             <xs:element name="nombre" type="xs:string" minOccurs="0"/>

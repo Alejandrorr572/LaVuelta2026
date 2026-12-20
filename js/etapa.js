@@ -174,7 +174,7 @@ class Etapa {
             src: "xml/altimetria.svg",
             alt: "Gráfico de la altimetría de la etapa",
             width: 640,
-            height: 274
+            height: 302
         }));
 
         $("main").append(seccion);

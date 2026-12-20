@@ -49,10 +49,7 @@ class GeneradorKML:
             coordenadas_ruta.append(coords)
             
             nombre_nodo = punto.find('u:nombre', self.ns)
-            if nombre_nodo is not None:
-                nombre = nombre_nodo.text
-            else:
-                nombre = "Punto en el km " + punto.find('u:distancia', self.ns).text
+            nombre = nombre_nodo.text if nombre_nodo is not None else None
             self._agregar_placemark(nombre, coords, "amarillo")
 
         meta = self.raiz_xml.find('.//u:lugar_meta/u:coordenadas', self.ns)
@@ -95,13 +92,14 @@ class GeneradorKML:
 
     def _agregar_placemark(self, nombre, coordenadas, estilo_id):
         pm = ET.SubElement(self.doc_kml, 'Placemark')
-        
-        name = ET.SubElement(pm, 'name')
-        name.text = nombre
-        
+
+        if nombre is not None:
+            name = ET.SubElement(pm, 'name')
+            name.text = nombre
+
         style_url = ET.SubElement(pm, 'styleUrl')
         style_url.text = f"#{estilo_id}"
-        
+
         punto = ET.SubElement(pm, 'Point')
         coords = ET.SubElement(punto, 'coordinates')
         coords.text = coordenadas
