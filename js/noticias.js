@@ -9,13 +9,11 @@ class Noticias {
     }
 
     buscar() {
-        const parametros = new URLSearchParams({
-            api_token: this.apikey,
-            search: this.busqueda,
-            language: "es"
-        });
+        const url = this.url + "?api_token=" + this.apikey
+            + "&search=" + encodeURIComponent(this.busqueda)
+            + "&language=es";
 
-        return fetch(this.url + "?" + parametros)
+        return fetch(url)
             .then(respuesta => {
                 if (!respuesta.ok) {
                     throw new Error("Error en la petición a TheNewsApi (" + respuesta.status + ")");

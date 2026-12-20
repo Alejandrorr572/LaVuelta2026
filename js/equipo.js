@@ -90,9 +90,9 @@ class Equipo {
 
     mostrarAlineacion() {
         const seccionAlineacion = document.querySelector("main > section:last-of-type");
-        const ordenados = [...this.alineacion].sort((a, b) => a.getDorsal() - b.getDorsal());
+        this.alineacion.sort((a, b) => a.getDorsal() - b.getDorsal());
 
-        ordenados.forEach(ciclista => {
+        this.alineacion.forEach(ciclista => {
             const articulo = document.createElement("article");
 
             const nombre = document.createElement("h4");

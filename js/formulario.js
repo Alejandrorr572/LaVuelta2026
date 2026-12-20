@@ -39,8 +39,8 @@ class Formulario {
             this.puntuacion++;
         }
 
-        const hito = form.querySelector('input[name="hitos"]:checked');
-        if (hito !== null && hito.value === "sprint_bonificado") {
+        const hitos = form.querySelectorAll('input[name="hitos"]:checked');
+        if (hitos.length === 1 && hitos[0].value === "sprint_bonificado") {
             this.puntuacion++;
         }
 

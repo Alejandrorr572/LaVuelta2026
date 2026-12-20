@@ -18,14 +18,13 @@ class Buscador {
         this.limpiar_busqueda();
 
         const resultados = [];
-        const texto = this.entrada.value.trim();
+        const texto_buscar = this.entrada.value.trim();
 
-        if (texto === "") {
+        if (texto_buscar === "") {
             return;
         }
 
-        const textoEscapado = texto.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-        const regexp = new RegExp(textoEscapado, "gi");
+        const regexp = new RegExp(texto_buscar, "gi");
 
         const nodos = document.createTreeWalker(document.querySelector("body"), NodeFilter.SHOW_TEXT);
         let nodo = nodos.nextNode();
@@ -39,10 +38,13 @@ class Buscador {
         }
 
         resultados.forEach(node => {
-            if (node.parentElement !== null) {
-                var new_text = node.textContent.replaceAll(regexp, "<mark>$&</mark>");
-                node.parentElement.innerHTML = new_text;
-            }
+            const partes = node.textContent.split(new RegExp(`(${texto_buscar})`, 'gi'));
+            node.replaceWith(...partes.map((parte, indice) => {
+                if (indice % 2 === 0) return document.createTextNode(parte);
+                const marca = document.createElement('mark');
+                marca.textContent = parte;
+                return marca;
+            }));
         });
     }
 

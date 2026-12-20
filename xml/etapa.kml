@@ -66,10 +66,31 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Punto en el km 32.8</name>
+      <styleUrl>#amarillo</styleUrl>
+      <Point>
+        <coordinates>-5.71950,37.13631,61.0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto en el km 35.9</name>
+      <styleUrl>#amarillo</styleUrl>
+      <Point>
+        <coordinates>-5.69160,37.12100,104.0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>El Coronil</name>
       <styleUrl>#amarillo</styleUrl>
       <Point>
         <coordinates>-5.64388,37.08183,94.0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto en el km 46.8</name>
+      <styleUrl>#amarillo</styleUrl>
+      <Point>
+        <coordinates>-5.59767,37.07121,130.0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
@@ -80,6 +101,13 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Punto en el km 56.7</name>
+      <styleUrl>#amarillo</styleUrl>
+      <Point>
+        <coordinates>-5.50816,37.08671,196.0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Morón de la Frontera</name>
       <styleUrl>#amarillo</styleUrl>
       <Point>
@@ -87,10 +115,59 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Punto en el km 63.7</name>
+      <styleUrl>#amarillo</styleUrl>
+      <Point>
+        <coordinates>-5.45354,37.12251,232.0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto en el km 72.4</name>
+      <styleUrl>#amarillo</styleUrl>
+      <Point>
+        <coordinates>-5.54157,37.12546,116.0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto en el km 78.8</name>
+      <styleUrl>#amarillo</styleUrl>
+      <Point>
+        <coordinates>-5.60369,37.15115,91.0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto en el km 81.4</name>
+      <styleUrl>#amarillo</styleUrl>
+      <Point>
+        <coordinates>-5.62827,37.13934,90.0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto en el km 86.0</name>
+      <styleUrl>#amarillo</styleUrl>
+      <Point>
+        <coordinates>-5.64640,37.17466,79.0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto en el km 105.0</name>
+      <styleUrl>#amarillo</styleUrl>
+      <Point>
+        <coordinates>-5.79364,37.29946,48.0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Alcalá de Guadalaíra</name>
       <styleUrl>#amarillo</styleUrl>
       <Point>
         <coordinates>-5.81313,37.32318,61.0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto en el km 111.9</name>
+      <styleUrl>#amarillo</styleUrl>
+      <Point>
+        <coordinates>-5.83852,37.33911,61.0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
@@ -108,6 +185,20 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Punto en el km 126.7</name>
+      <styleUrl>#amarillo</styleUrl>
+      <Point>
+        <coordinates>-5.71769,37.40832,151.0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto en el km 127.8</name>
+      <styleUrl>#amarillo</styleUrl>
+      <Point>
+        <coordinates>-5.70723,37.40319,185.0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Carmona</name>
       <styleUrl>#amarillo</styleUrl>
       <Point>
@@ -115,10 +206,52 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Punto en el km 137.0</name>
+      <styleUrl>#amarillo</styleUrl>
+      <Point>
+        <coordinates>-5.64831,37.46800,222.0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto en el km 141.2</name>
+      <styleUrl>#amarillo</styleUrl>
+      <Point>
+        <coordinates>-5.67774,37.49007,124.0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto en el km 144.7</name>
+      <styleUrl>#amarillo</styleUrl>
+      <Point>
+        <coordinates>-5.71302,37.50157,96.0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto en el km 154.0</name>
+      <styleUrl>#amarillo</styleUrl>
+      <Point>
+        <coordinates>-5.81353,37.51196,53.0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto en el km 159.3</name>
+      <styleUrl>#amarillo</styleUrl>
+      <Point>
+        <coordinates>-5.85780,37.53938,27.0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>La Rinconada</name>
       <styleUrl>#amarillo</styleUrl>
       <Point>
         <coordinates>-5.92900,37.47876,13.0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto en el km 174.0</name>
+      <styleUrl>#amarillo</styleUrl>
+      <Point>
+        <coordinates>-5.97784,37.48814,10.0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
@@ -135,44 +268,35 @@
         <tessellate>1</tessellate>
         <coordinates>
 -5.92503,37.24186,39.0
--5.92503,37.24186,39.0
 -5.92429,37.16286,12.0
 -5.79604,37.18141,35.0
 -5.71950,37.13631,61.0
 -5.69160,37.12100,104.0
--5.68567,37.11172,73.0
 -5.64388,37.08183,94.0
--5.62877,37.07987,135.0
 -5.59767,37.07121,130.0
 -5.52796,37.06859,169.0
 -5.50816,37.08671,196.0
--5.48665,37.09474,166.0
 -5.47226,37.10576,201.0
--5.46281,37.11552,195.0
 -5.45354,37.12251,232.0
 -5.54157,37.12546,116.0
 -5.60369,37.15115,91.0
 -5.62827,37.13934,90.0
 -5.64640,37.17466,79.0
 -5.79364,37.29946,48.0
--5.80245,37.31015,28.0
 -5.81313,37.32318,61.0
 -5.83852,37.33911,61.0
 -5.78002,37.36282,132.0
 -5.75805,37.38765,141.0
 -5.71769,37.40832,151.0
 -5.70723,37.40319,185.0
--5.70495,37.41161,166.0
 -5.67951,37.43608,197.0
 -5.64831,37.46800,222.0
--5.65276,37.48004,183.0
 -5.67774,37.49007,124.0
 -5.71302,37.50157,96.0
 -5.81353,37.51196,53.0
 -5.85780,37.53938,27.0
 -5.92900,37.47876,13.0
 -5.97784,37.48814,10.0
--5.98338,37.39956,17.0
 -5.98338,37.39956,17.0
 </coordinates>
       </LineString>

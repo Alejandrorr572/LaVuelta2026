@@ -45,7 +45,7 @@ class Etapa {
         const numero = etapa.find("numero").text();
         const salida = etapa.find("ciudad_comienzo").text();
         const meta = etapa.find("ciudad_fin").text();
-        const fecha = etapa.find("fecha").text().replaceAll("-", "/");
+        const fecha = etapa.find("fecha").text().split("-").reverse().join("/");
 
         $("main > h2").text("Etapa " + numero + ": " + salida + " a " + meta + " (" + fecha + ")");
     }
@@ -224,9 +224,11 @@ class CargadorKML {
     }
 
     insertarCapaKML() {
+        const seccion = $("<section>");
         const contenedor = $("<div>");
-        $("main").append($("<h3>").text("Mapa dinámico"));
-        $("main").append(contenedor);
+        seccion.append($("<h3>").text("Mapa dinámico"));
+        seccion.append(contenedor);
+        $("main").append(seccion);
 
         const mapa = L.map(contenedor[0]);
 
@@ -241,13 +243,7 @@ class CargadorKML {
             .addTo(mapa)
             .bindPopup("Salida de la etapa");
 
-        const [latitudSalida, longitudSalida] = this.salida;
-        const limites = L.latLngBounds(this.puntos_kml.flatMap(([latitud, longitud]) => [
-            [latitud, longitud],
-            [2 * latitudSalida - latitud, 2 * longitudSalida - longitud]
-        ]));
-
-        mapa.setView(this.salida, mapa.getBoundsZoom(limites));
+        mapa.setView(this.salida, 10);
     }
 }
 

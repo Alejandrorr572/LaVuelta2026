@@ -4,7 +4,7 @@
     <nombre>Dos Hermanas a Sevilla</nombre>
     <numero>17</numero>
     <longitud_etapa tipo_unidad="km">185.1</longitud_etapa>
-    <fecha>09-09-2026</fecha>
+    <fecha>2026-09-09</fecha>
     <mejor_tiempo>04:07:15</mejor_tiempo>
     <velocidad_media tipo_unidad="km/h">44.89</velocidad_media>
     <desnivel tipo_unidad="metros">890</desnivel>
@@ -62,14 +62,6 @@
 
     <puntos_anonimos>
         <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.92503</longitud>
-                <latitud unidades="grados">37.24186</latitud>
-                <altitud unidades="metros">39.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">0.0</distancia>
-        </punto>
-        <punto>
             <nombre>Los Palacios y Villafranca</nombre>
             <coordenadas>
                 <longitud unidades="grados">-5.92429</longitud>
@@ -104,14 +96,6 @@
             <distancia unidades="km">35.9</distancia>
         </punto>
         <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.68567</longitud>
-                <latitud unidades="grados">37.11172</latitud>
-                <altitud unidades="metros">73.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">37.1</distancia>
-        </punto>
-        <punto>
             <nombre>El Coronil</nombre>
             <coordenadas>
                 <longitud unidades="grados">-5.64388</longitud>
@@ -119,14 +103,6 @@
                 <altitud unidades="metros">94.0</altitud>
             </coordenadas>
             <distancia unidades="km">42.3</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.62877</longitud>
-                <latitud unidades="grados">37.07987</latitud>
-                <altitud unidades="metros">135.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">43.9</distancia>
         </punto>
         <punto>
             <coordenadas>
@@ -154,14 +130,6 @@
             <distancia unidades="km">56.7</distancia>
         </punto>
         <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.48665</longitud>
-                <latitud unidades="grados">37.09474</latitud>
-                <altitud unidades="metros">166.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">58.9</distancia>
-        </punto>
-        <punto>
             <nombre>Morón de la Frontera</nombre>
             <coordenadas>
                 <longitud unidades="grados">-5.47226</longitud>
@@ -169,14 +137,6 @@
                 <altitud unidades="metros">201.0</altitud>
             </coordenadas>
             <distancia unidades="km">60.8</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.46281</longitud>
-                <latitud unidades="grados">37.11552</latitud>
-                <altitud unidades="metros">195.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">62.2</distancia>
         </punto>
         <punto>
             <coordenadas>
@@ -225,14 +185,6 @@
                 <altitud unidades="metros">48.0</altitud>
             </coordenadas>
             <distancia unidades="km">105.0</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.80245</longitud>
-                <latitud unidades="grados">37.31015</latitud>
-                <altitud unidades="metros">28.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">106.5</distancia>
         </punto>
         <punto>
             <nombre>Alcalá de Guadalaíra</nombre>
@@ -286,14 +238,6 @@
             <distancia unidades="km">127.8</distancia>
         </punto>
         <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.70495</longitud>
-                <latitud unidades="grados">37.41161</latitud>
-                <altitud unidades="metros">166.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">128.8</distancia>
-        </punto>
-        <punto>
             <nombre>Carmona</nombre>
             <coordenadas>
                 <longitud unidades="grados">-5.67951</longitud>
@@ -309,14 +253,6 @@
                 <altitud unidades="metros">222.0</altitud>
             </coordenadas>
             <distancia unidades="km">137.0</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.65276</longitud>
-                <latitud unidades="grados">37.48004</latitud>
-                <altitud unidades="metros">183.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">138.7</distancia>
         </punto>
         <punto>
             <coordenadas>
@@ -366,14 +302,6 @@
                 <altitud unidades="metros">10.0</altitud>
             </coordenadas>
             <distancia unidades="km">174.0</distancia>
-        </punto>
-        <punto>
-            <coordenadas>
-                <longitud unidades="grados">-5.98338</longitud>
-                <latitud unidades="grados">37.39956</latitud>
-                <altitud unidades="metros">17.0</altitud>
-            </coordenadas>
-            <distancia unidades="km">185.5</distancia>
         </punto>
     </puntos_anonimos>
 

@@ -44,7 +44,13 @@ class GeneradorAltimetria:
         if salida is not None:
             alt = float(salida.find('u:altitud', self.ns).text)
             self.puntos.append({'dist': 0.0, 'alt': alt, 'nombre': 'Salida'})
-            
+
+        meta = raiz.find('.//u:lugar_meta/u:coordenadas', self.ns)
+        if meta is not None:
+            dist = float(raiz.find('u:longitud_etapa', self.ns).text)
+            alt = float(meta.find('u:altitud', self.ns).text)
+            self.puntos.append({'dist': dist, 'alt': alt, 'nombre': 'Meta'})
+
         self.puntos.sort(key=lambda p: p['dist'])
 
         puntos_unicos = []

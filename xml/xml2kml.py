@@ -49,8 +49,11 @@ class GeneradorKML:
             coordenadas_ruta.append(coords)
             
             nombre_nodo = punto.find('u:nombre', self.ns)
-            if nombre_nodo is not None and nombre_nodo.text:
-                self._agregar_placemark(nombre_nodo.text, coords, "amarillo")
+            if nombre_nodo is not None:
+                nombre = nombre_nodo.text
+            else:
+                nombre = "Punto en el km " + punto.find('u:distancia', self.ns).text
+            self._agregar_placemark(nombre, coords, "amarillo")
 
         meta = self.raiz_xml.find('.//u:lugar_meta/u:coordenadas', self.ns)
         if meta is not None:
@@ -131,6 +134,6 @@ class GeneradorKML:
 if __name__ == "__main__":
     base_dir = os.path.dirname(os.path.abspath(__file__))
     file_path = os.path.join(base_dir, 'etapaEsquema.xml')
-    generador = GeneradorKML(file_path, "etapa.kml")
+    generador = GeneradorKML(file_path, os.path.join(base_dir, 'etapa.kml'))
     generador.procesar()
     print("El archivo 'etapa.kml' se ha generado exitosamente mediante el árbol DOM.")

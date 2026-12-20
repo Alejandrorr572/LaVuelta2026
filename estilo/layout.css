@@ -157,8 +157,8 @@ form > fieldset > button {
     align-self: center;
 }
 
-/* Especificidad: 002 */
-main > div {
+/* Especificidad: 003 */
+main > section > div {
     width: 80%;
     height: 25em;
 }
@@ -258,8 +258,8 @@ main > div {
         height: auto;
     }
 
-    /* Especificidad: 002 */
-    main > div {
+    /* Especificidad: 003 */
+    main > section > div {
         width: 100%; /*ADVERTENCIA: redefinición de la propiedad con valor original 80% */
     }
 }

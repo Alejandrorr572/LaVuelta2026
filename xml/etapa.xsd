@@ -4,18 +4,14 @@
     xmlns="http://www.uniovi.es"
     elementFormDefault="qualified">
 
-  <xs:notation name="jpg" public="image/jpg" system="image/jpg"/>
-  <xs:notation name="mp4" public="video/mp4" system="video/mp4"/>
-  <xs:notation name="mp3" public="audio/mp3" system="audio/mp3"/>
-
   <xs:element name="etapa">
     <xs:complexType>
       <xs:sequence>
         <xs:element name="nombre" type="xs:string"/>
         <xs:element name="numero" type="TipoNumeroEtapa"/>
         <xs:element name="longitud_etapa" type="TipoLongitudEtapa"/>
-        <xs:element name="fecha" type="TipoFecha"/>
-        <xs:element name="mejor_tiempo" type="TipoTiempo"/>
+        <xs:element name="fecha" type="xs:date"/>
+        <xs:element name="mejor_tiempo" type="xs:time"/>
         <xs:element name="velocidad_media" type="TipoVelocidadMedia"/>
         <xs:element name="desnivel" type="TipoDesnivel"/>
         <xs:element name="ciudad_comienzo" type="xs:string"/>
@@ -41,12 +37,6 @@
     </xs:restriction>
   </xs:simpleType>
 
-  <xs:simpleType name="TipoFecha">
-    <xs:restriction base="xs:string">
-      <xs:pattern value="(0[1-9]|[12][0-9]|3[01])-(0[1-9]|1[0-2])-\d{4}"/>
-    </xs:restriction>
-  </xs:simpleType>
-
   <xs:simpleType name="TipoTiempo">
     <xs:restriction base="xs:string">
       <xs:pattern value="\d{2,3}:[0-5]\d:[0-5]\d"/>
@@ -64,7 +54,6 @@
       <xs:enumeration value="Llana"/>
       <xs:enumeration value="Montaña"/>
       <xs:enumeration value="Media Montaña"/>
-      <xs:enumeration value="Media montaña"/>
       <xs:enumeration value="Contrarreloj Individual"/>
       <xs:enumeration value="Contrarreloj por equipos"/>
     </xs:restriction>
@@ -75,7 +64,6 @@
       <xs:enumeration value="1ª Categoría"/>
       <xs:enumeration value="2ª Categoría"/>
       <xs:enumeration value="3ª Categoría"/>
-      <xs:enumeration value="4ª Categoría"/>
       <xs:enumeration value="Categoría Especial"/>
       <xs:enumeration value="Bonificado"/>
     </xs:restriction>

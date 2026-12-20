@@ -29,25 +29,16 @@ class Carrusel {
     }
 
     procesarJSONFotografias(datos) {
-        this.fotografias = [];
-
         $.each(datos.items, (indice, foto) => {
-            if (this.fotografias.length > this.maximo) {
+            if (indice > this.maximo) {
                 return false;
             }
 
-            const url = foto.media.m.replace("_m.", "_z.");
-            const repetida = this.fotografias.some(fotografia => fotografia.url === url);
-
-            if (!repetida) {
-                this.fotografias.push({
-                    url: url,
-                    titulo: foto.title.trim() !== "" ? foto.title : "Fotografía de La Vuelta 2026"
-                });
-            }
+            this.fotografias.push({
+                url: foto.media.m.replace("_m.", "_z."),
+                titulo: "Instantánea de LaVuelta: " + foto.title
+            });
         });
-
-        this.maximo = this.fotografias.length - 1;
     }
 
     mostrarFotografias() {
