@@ -46,6 +46,11 @@ class Buscador {
                 return marca;
             }));
         });
+
+        const primero = document.querySelector("main mark");
+        if (primero !== null) {
+            primero.scrollIntoView({ behavior: "smooth", block: "center" });
+        }
     }
 
     limpiar_busqueda() {
